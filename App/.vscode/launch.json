@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Verity",
+      "request": "launch",
+      "mainClass": "Main",
+      "vmArgs": "--module-path C:/PATH/TO/javafx-sdk-27.0.1.1/lib --add-modules javafx.controls,javafx.fxml"
+    }
+  ]
+}
